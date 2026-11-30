@@ -1,0 +1,36 @@
+[
+    {
+        "roll_no": "101",
+        "name": "Aarav Sharma",
+        "class_name": "FY CSE AIML",
+        "subjects": [
+            "Python",
+            "Mathematics",
+            "Electronics"
+        ],
+        "marks": [
+            88,
+            79,
+            91
+        ],
+        "attendance_attended": 42,
+        "attendance_total": 45
+    },
+    {
+        "roll_no": "102",
+        "name": "Meera Patil",
+        "class_name": "FY CSE AIML",
+        "subjects": [
+            "Python",
+            "Mathematics",
+            "Electronics"
+        ],
+        "marks": [
+            95,
+            86,
+            89
+        ],
+        "attendance_attended": 44,
+        "attendance_total": 45
+    }
+]

@@ -1,0 +1,11 @@
+flowchart TD
+    A([Start]) --> B{Data file exists?}
+    B -- No --> C[Create empty JSON list]
+    C --> D[Return empty records]
+    B -- Yes --> E[Read and parse JSON]
+    E --> F{Valid JSON list?}
+    F -- No --> G[Raise readable data error]
+    F -- Yes --> H[Return student records]
+    D --> I([End])
+    G --> I
+    H --> I

@@ -1,0 +1,7 @@
+flowchart TD
+    A([Start]) --> B[Receive student record list]
+    B --> C[Create data directory if needed]
+    C --> D[Write JSON to temporary file]
+    D --> E[Replace target JSON file]
+    E --> F[Return save complete]
+    F --> G([End])

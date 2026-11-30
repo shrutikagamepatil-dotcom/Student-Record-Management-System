@@ -1,0 +1,15 @@
+flowchart TD
+    A([Start]) --> B[/Enter roll number/]
+    B --> C[Find student]
+    C --> D{Student exists?}
+    D -- No --> E[Display missing-record error]
+    E --> Z([End])
+    D -- Yes --> F[Choose name or class to update]
+    F --> G[/Enter new value/]
+    G --> H{Updated record valid?}
+    H -- No --> I[Display validation error]
+    I --> F
+    H -- Yes --> J[Update record]
+    J --> K[Save JSON]
+    K --> L[Display confirmation]
+    L --> Z

@@ -1,0 +1,12 @@
+flowchart TD
+    A([Start]) --> B[/Enter student details/]
+    B --> C{Required fields valid?}
+    C -- No --> D[Show validation error]
+    D --> B
+    C -- Yes --> E{Roll number already exists?}
+    E -- Yes --> F[Show duplicate error]
+    F --> Z([End])
+    E -- No --> G[Add student to records]
+    G --> H[Save JSON data]
+    H --> I[Show success message]
+    I --> Z

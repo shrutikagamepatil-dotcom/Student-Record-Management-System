@@ -1,0 +1,8 @@
+flowchart TD
+    A([Start]) --> B[/Enter roll number/]
+    B --> C[Search records]
+    C --> D{Match found?}
+    D -- Yes --> E[Display student details]
+    D -- No --> F[Display not-found message]
+    E --> G([End])
+    F --> G

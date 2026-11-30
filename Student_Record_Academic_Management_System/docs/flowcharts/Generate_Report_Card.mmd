@@ -1,0 +1,12 @@
+flowchart TD
+    A([Start]) --> B[/Enter roll number/]
+    B --> C[Find student]
+    C --> D{Student found?}
+    D -- No --> E[Show not-found message]
+    E --> Z([End])
+    D -- Yes --> F[Calculate average and grade]
+    F --> G[Calculate attendance percentage]
+    G --> H[Format report card]
+    H --> I[Display report]
+    I --> J[Save report text file]
+    J --> Z
